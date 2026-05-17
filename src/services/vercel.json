@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ],
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "env": {
+    "VITE_SUPABASE_URL": "https://lhxtcentgmneudtsoyar.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxoeHRjZW50Z21uZXVkdHNveWFyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg4MzA4NzcsImV4cCI6MjA5NDQwNjg3N30.w8wLjRbDTXXocQWVnDp-Hx84tL1Z2a3eY81khTGkQIM"
+  }
+}
